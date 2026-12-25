@@ -71,3 +71,9 @@ The preview is the first sheet of a real LibreOffice Calc PDF export, not a mock
 
 ---
 **Freddy Asiani — Data Analytics Studio 2027** · [Portfolio](https://frederic-asiani.github.io/) · [LinkedIn](https://www.linkedin.com/in/freddy-asiani/)
+
+## Contrôle qualité & périmètre / Quality review
+
+Démonstration assistée, plages fixes de 240 factures et 30 clients, arrêtée au 31/12/2026. Ne pas modifier la date d’arrêté ou ajouter des lignes sans régénérer le fichier. La vérification indépendante des 20 combinaisons de filtres ne remplace pas un test natif Microsoft Excel.
+
+[Contrôles réalisés, limites et améliorations](https://frederic-asiani.github.io/projets/10-excel-recouvrement/#qualite).
