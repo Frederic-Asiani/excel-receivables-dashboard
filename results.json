@@ -1,0 +1,2642 @@
+{
+  "case": "Pilotage du poste clients et priorités de recouvrement",
+  "data_type": "100% synthetic",
+  "snapshot": "2026-12-31",
+  "seed": 20261225,
+  "default_selection": {
+    "segment": "Tous",
+    "zone": "Toutes",
+    "invoices": 240,
+    "clients": 30,
+    "billed_usd": 1119147.25,
+    "paid_usd": 732135.42,
+    "balance_usd": 387011.83,
+    "overdue_usd": 324575.73,
+    "overdue_ratio": 0.8386713398399217,
+    "overdue_91plus_usd": 216024.08,
+    "collection_ratio": 0.6541904293648579,
+    "aging": [
+      {
+        "bucket": "Non échu",
+        "balance_usd": 62436.1,
+        "invoices": 17
+      },
+      {
+        "bucket": "1–30 j",
+        "balance_usd": 57772.6,
+        "invoices": 20
+      },
+      {
+        "bucket": "31–60 j",
+        "balance_usd": 28315.37,
+        "invoices": 11
+      },
+      {
+        "bucket": "61–90 j",
+        "balance_usd": 22463.68,
+        "invoices": 6
+      },
+      {
+        "bucket": "91+ j",
+        "balance_usd": 216024.08,
+        "invoices": 84
+      }
+    ],
+    "top5": [
+      {
+        "client": "CL-013",
+        "overdue_usd": 21832.68,
+        "balance_usd": 23357.93,
+        "max_days_overdue": 305
+      },
+      {
+        "client": "CL-002",
+        "overdue_usd": 21031.87,
+        "balance_usd": 21031.87,
+        "max_days_overdue": 200
+      },
+      {
+        "client": "CL-027",
+        "overdue_usd": 18769.81,
+        "balance_usd": 18769.81,
+        "max_days_overdue": 256
+      },
+      {
+        "client": "CL-029",
+        "overdue_usd": 18551.55,
+        "balance_usd": 18551.55,
+        "max_days_overdue": 290
+      },
+      {
+        "client": "CL-003",
+        "overdue_usd": 17563.69,
+        "balance_usd": 24645.32,
+        "max_days_overdue": 174
+      }
+    ],
+    "invoice_vintage": [
+      {
+        "month": "01/2026",
+        "billed_usd": 115638.0,
+        "paid_usd": 86184.14
+      },
+      {
+        "month": "02/2026",
+        "billed_usd": 69883.0,
+        "paid_usd": 43562.26
+      },
+      {
+        "month": "03/2026",
+        "billed_usd": 126358.5,
+        "paid_usd": 88187.85
+      },
+      {
+        "month": "04/2026",
+        "billed_usd": 97331.75,
+        "paid_usd": 72623.63
+      },
+      {
+        "month": "05/2026",
+        "billed_usd": 74207.25,
+        "paid_usd": 60524.57
+      },
+      {
+        "month": "06/2026",
+        "billed_usd": 85856.5,
+        "paid_usd": 46760.08
+      },
+      {
+        "month": "07/2026",
+        "billed_usd": 103585.75,
+        "paid_usd": 80483.01
+      },
+      {
+        "month": "08/2026",
+        "billed_usd": 99633.0,
+        "paid_usd": 67643.19
+      },
+      {
+        "month": "09/2026",
+        "billed_usd": 86231.25,
+        "paid_usd": 65361.57
+      },
+      {
+        "month": "10/2026",
+        "billed_usd": 98609.0,
+        "paid_usd": 48285.65
+      },
+      {
+        "month": "11/2026",
+        "billed_usd": 104282.5,
+        "paid_usd": 42303.65
+      },
+      {
+        "month": "12/2026",
+        "billed_usd": 57530.75,
+        "paid_usd": 30215.82
+      }
+    ]
+  },
+  "all_filter_combinations": [
+    {
+      "segment": "Tous",
+      "zone": "Toutes",
+      "invoices": 240,
+      "clients": 30,
+      "billed_usd": 1119147.25,
+      "paid_usd": 732135.42,
+      "balance_usd": 387011.83,
+      "overdue_usd": 324575.73,
+      "overdue_ratio": 0.8386713398399217,
+      "overdue_91plus_usd": 216024.08,
+      "collection_ratio": 0.6541904293648579,
+      "aging": [
+        {
+          "bucket": "Non échu",
+          "balance_usd": 62436.1,
+          "invoices": 17
+        },
+        {
+          "bucket": "1–30 j",
+          "balance_usd": 57772.6,
+          "invoices": 20
+        },
+        {
+          "bucket": "31–60 j",
+          "balance_usd": 28315.37,
+          "invoices": 11
+        },
+        {
+          "bucket": "61–90 j",
+          "balance_usd": 22463.68,
+          "invoices": 6
+        },
+        {
+          "bucket": "91+ j",
+          "balance_usd": 216024.08,
+          "invoices": 84
+        }
+      ],
+      "top5": [
+        {
+          "client": "CL-013",
+          "overdue_usd": 21832.68,
+          "balance_usd": 23357.93,
+          "max_days_overdue": 305
+        },
+        {
+          "client": "CL-002",
+          "overdue_usd": 21031.87,
+          "balance_usd": 21031.87,
+          "max_days_overdue": 200
+        },
+        {
+          "client": "CL-027",
+          "overdue_usd": 18769.81,
+          "balance_usd": 18769.81,
+          "max_days_overdue": 256
+        },
+        {
+          "client": "CL-029",
+          "overdue_usd": 18551.55,
+          "balance_usd": 18551.55,
+          "max_days_overdue": 290
+        },
+        {
+          "client": "CL-003",
+          "overdue_usd": 17563.69,
+          "balance_usd": 24645.32,
+          "max_days_overdue": 174
+        }
+      ],
+      "invoice_vintage": [
+        {
+          "month": "01/2026",
+          "billed_usd": 115638.0,
+          "paid_usd": 86184.14
+        },
+        {
+          "month": "02/2026",
+          "billed_usd": 69883.0,
+          "paid_usd": 43562.26
+        },
+        {
+          "month": "03/2026",
+          "billed_usd": 126358.5,
+          "paid_usd": 88187.85
+        },
+        {
+          "month": "04/2026",
+          "billed_usd": 97331.75,
+          "paid_usd": 72623.63
+        },
+        {
+          "month": "05/2026",
+          "billed_usd": 74207.25,
+          "paid_usd": 60524.57
+        },
+        {
+          "month": "06/2026",
+          "billed_usd": 85856.5,
+          "paid_usd": 46760.08
+        },
+        {
+          "month": "07/2026",
+          "billed_usd": 103585.75,
+          "paid_usd": 80483.01
+        },
+        {
+          "month": "08/2026",
+          "billed_usd": 99633.0,
+          "paid_usd": 67643.19
+        },
+        {
+          "month": "09/2026",
+          "billed_usd": 86231.25,
+          "paid_usd": 65361.57
+        },
+        {
+          "month": "10/2026",
+          "billed_usd": 98609.0,
+          "paid_usd": 48285.65
+        },
+        {
+          "month": "11/2026",
+          "billed_usd": 104282.5,
+          "paid_usd": 42303.65
+        },
+        {
+          "month": "12/2026",
+          "billed_usd": 57530.75,
+          "paid_usd": 30215.82
+        }
+      ]
+    },
+    {
+      "segment": "Tous",
+      "zone": "Centre",
+      "invoices": 72,
+      "clients": 9,
+      "billed_usd": 356627.0,
+      "paid_usd": 209828.61,
+      "balance_usd": 146798.39,
+      "overdue_usd": 117470.83,
+      "overdue_ratio": 0.8002187898654747,
+      "overdue_91plus_usd": 65767.28,
+      "collection_ratio": 0.5883699495551374,
+      "aging": [
+        {
+          "bucket": "Non échu",
+          "balance_usd": 29327.56,
+          "invoices": 7
+        },
+        {
+          "bucket": "1–30 j",
+          "balance_usd": 25345.49,
+          "invoices": 8
+        },
+        {
+          "bucket": "31–60 j",
+          "balance_usd": 10438.37,
+          "invoices": 4
+        },
+        {
+          "bucket": "61–90 j",
+          "balance_usd": 15919.69,
+          "invoices": 3
+        },
+        {
+          "bucket": "91+ j",
+          "balance_usd": 65767.28,
+          "invoices": 23
+        }
+      ],
+      "top5": [
+        {
+          "client": "CL-013",
+          "overdue_usd": 21832.68,
+          "balance_usd": 23357.93,
+          "max_days_overdue": 305
+        },
+        {
+          "client": "CL-002",
+          "overdue_usd": 21031.87,
+          "balance_usd": 21031.87,
+          "max_days_overdue": 200
+        },
+        {
+          "client": "CL-027",
+          "overdue_usd": 18769.81,
+          "balance_usd": 18769.81,
+          "max_days_overdue": 256
+        },
+        {
+          "client": "CL-003",
+          "overdue_usd": 17563.69,
+          "balance_usd": 24645.32,
+          "max_days_overdue": 174
+        },
+        {
+          "client": "CL-001",
+          "overdue_usd": 14351.43,
+          "balance_usd": 14351.43,
+          "max_days_overdue": 201
+        }
+      ],
+      "invoice_vintage": [
+        {
+          "month": "01/2026",
+          "billed_usd": 25127.25,
+          "paid_usd": 18732.88
+        },
+        {
+          "month": "02/2026",
+          "billed_usd": 14326.75,
+          "paid_usd": 11051.63
+        },
+        {
+          "month": "03/2026",
+          "billed_usd": 32401.75,
+          "paid_usd": 29864.13
+        },
+        {
+          "month": "04/2026",
+          "billed_usd": 51878.25,
+          "paid_usd": 34183.0
+        },
+        {
+          "month": "05/2026",
+          "billed_usd": 19677.25,
+          "paid_usd": 14776.5
+        },
+        {
+          "month": "06/2026",
+          "billed_usd": 45026.25,
+          "paid_usd": 23012.88
+        },
+        {
+          "month": "07/2026",
+          "billed_usd": 13851.75,
+          "paid_usd": 6869.82
+        },
+        {
+          "month": "08/2026",
+          "billed_usd": 45379.0,
+          "paid_usd": 32909.19
+        },
+        {
+          "month": "09/2026",
+          "billed_usd": 15025.5,
+          "paid_usd": 7294.25
+        },
+        {
+          "month": "10/2026",
+          "billed_usd": 35904.25,
+          "paid_usd": 16433.14
+        },
+        {
+          "month": "11/2026",
+          "billed_usd": 40152.25,
+          "paid_usd": 11406.82
+        },
+        {
+          "month": "12/2026",
+          "billed_usd": 17876.75,
+          "paid_usd": 3294.37
+        }
+      ]
+    },
+    {
+      "segment": "Tous",
+      "zone": "Est",
+      "invoices": 72,
+      "clients": 9,
+      "billed_usd": 323481.75,
+      "paid_usd": 213766.87,
+      "balance_usd": 109714.88,
+      "overdue_usd": 92557.76,
+      "overdue_ratio": 0.8436208470537451,
+      "overdue_91plus_usd": 76950.52,
+      "collection_ratio": 0.6608313142858909,
+      "aging": [
+        {
+          "bucket": "Non échu",
+          "balance_usd": 17157.12,
+          "invoices": 3
+        },
+        {
+          "bucket": "1–30 j",
+          "balance_usd": 13050.75,
+          "invoices": 4
+        },
+        {
+          "bucket": "31–60 j",
+          "balance_usd": 793.75,
+          "invoices": 1
+        },
+        {
+          "bucket": "61–90 j",
+          "balance_usd": 1762.74,
+          "invoices": 2
+        },
+        {
+          "bucket": "91+ j",
+          "balance_usd": 76950.52,
+          "invoices": 30
+        }
+      ],
+      "top5": [
+        {
+          "client": "CL-029",
+          "overdue_usd": 18551.55,
+          "balance_usd": 18551.55,
+          "max_days_overdue": 290
+        },
+        {
+          "client": "CL-030",
+          "overdue_usd": 13357.18,
+          "balance_usd": 13357.18,
+          "max_days_overdue": 238
+        },
+        {
+          "client": "CL-005",
+          "overdue_usd": 10751.12,
+          "balance_usd": 16845.24,
+          "max_days_overdue": 321
+        },
+        {
+          "client": "CL-006",
+          "overdue_usd": 10576.86,
+          "balance_usd": 10576.86,
+          "max_days_overdue": 298
+        },
+        {
+          "client": "CL-017",
+          "overdue_usd": 10437.69,
+          "balance_usd": 10437.69,
+          "max_days_overdue": 150
+        }
+      ],
+      "invoice_vintage": [
+        {
+          "month": "01/2026",
+          "billed_usd": 28954.25,
+          "paid_usd": 17290.32
+        },
+        {
+          "month": "02/2026",
+          "billed_usd": 21803.25,
+          "paid_usd": 19696.63
+        },
+        {
+          "month": "03/2026",
+          "billed_usd": 40103.0,
+          "paid_usd": 27058.58
+        },
+        {
+          "month": "04/2026",
+          "billed_usd": 32752.25,
+          "paid_usd": 25739.38
+        },
+        {
+          "month": "05/2026",
+          "billed_usd": 31028.75,
+          "paid_usd": 24715.63
+        },
+        {
+          "month": "06/2026",
+          "billed_usd": 27327.5,
+          "paid_usd": 13788.88
+        },
+        {
+          "month": "07/2026",
+          "billed_usd": 19628.25,
+          "paid_usd": 6732.69
+        },
+        {
+          "month": "08/2026",
+          "billed_usd": 18576.25,
+          "paid_usd": 8200.87
+        },
+        {
+          "month": "09/2026",
+          "billed_usd": 41528.5,
+          "paid_usd": 38972.01
+        },
+        {
+          "month": "10/2026",
+          "billed_usd": 18351.75,
+          "paid_usd": 13045.31
+        },
+        {
+          "month": "11/2026",
+          "billed_usd": 20702.0,
+          "paid_usd": 4857.19
+        },
+        {
+          "month": "12/2026",
+          "billed_usd": 22726.0,
+          "paid_usd": 13669.38
+        }
+      ]
+    },
+    {
+      "segment": "Tous",
+      "zone": "Ouest",
+      "invoices": 48,
+      "clients": 6,
+      "billed_usd": 219292.75,
+      "paid_usd": 160644.39,
+      "balance_usd": 58648.36,
+      "overdue_usd": 49623.11,
+      "overdue_ratio": 0.846112491466087,
+      "overdue_91plus_usd": 22876.62,
+      "collection_ratio": 0.7325567762728133,
+      "aging": [
+        {
+          "bucket": "Non échu",
+          "balance_usd": 9025.25,
+          "invoices": 2
+        },
+        {
+          "bucket": "1–30 j",
+          "balance_usd": 16038.86,
+          "invoices": 7
+        },
+        {
+          "bucket": "31–60 j",
+          "balance_usd": 10707.63,
+          "invoices": 4
+        },
+        {
+          "bucket": "61–90 j",
+          "balance_usd": 0.0,
+          "invoices": 0
+        },
+        {
+          "bucket": "91+ j",
+          "balance_usd": 22876.62,
+          "invoices": 12
+        }
+      ],
+      "top5": [
+        {
+          "client": "CL-007",
+          "overdue_usd": 17239.43,
+          "balance_usd": 18489.43,
+          "max_days_overdue": 265
+        },
+        {
+          "client": "CL-009",
+          "overdue_usd": 11819.06,
+          "balance_usd": 19594.31,
+          "max_days_overdue": 257
+        },
+        {
+          "client": "CL-008",
+          "overdue_usd": 7513.31,
+          "balance_usd": 7513.31,
+          "max_days_overdue": 204
+        },
+        {
+          "client": "CL-020",
+          "overdue_usd": 6463.31,
+          "balance_usd": 6463.31,
+          "max_days_overdue": 331
+        },
+        {
+          "client": "CL-021",
+          "overdue_usd": 4019.06,
+          "balance_usd": 4019.06,
+          "max_days_overdue": 317
+        }
+      ],
+      "invoice_vintage": [
+        {
+          "month": "01/2026",
+          "billed_usd": 24877.25,
+          "paid_usd": 21770.69
+        },
+        {
+          "month": "02/2026",
+          "billed_usd": 20551.5,
+          "paid_usd": 8313.5
+        },
+        {
+          "month": "03/2026",
+          "billed_usd": 15825.75,
+          "paid_usd": 15294.38
+        },
+        {
+          "month": "04/2026",
+          "billed_usd": 7226.0,
+          "paid_usd": 7226.0
+        },
+        {
+          "month": "05/2026",
+          "billed_usd": 17400.75,
+          "paid_usd": 14931.94
+        },
+        {
+          "month": "06/2026",
+          "billed_usd": 4601.5,
+          "paid_usd": 4538.81
+        },
+        {
+          "month": "07/2026",
+          "billed_usd": 30528.25,
+          "paid_usd": 28153.0
+        },
+        {
+          "month": "08/2026",
+          "billed_usd": 23126.5,
+          "paid_usd": 21032.56
+        },
+        {
+          "month": "09/2026",
+          "billed_usd": 21501.25,
+          "paid_usd": 17144.56
+        },
+        {
+          "month": "10/2026",
+          "billed_usd": 31002.25,
+          "paid_usd": 13725.57
+        },
+        {
+          "month": "11/2026",
+          "billed_usd": 22651.75,
+          "paid_usd": 8513.38
+        },
+        {
+          "month": "12/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        }
+      ]
+    },
+    {
+      "segment": "Tous",
+      "zone": "Sud",
+      "invoices": 48,
+      "clients": 6,
+      "billed_usd": 219745.75,
+      "paid_usd": 147895.55,
+      "balance_usd": 71850.2,
+      "overdue_usd": 64924.03,
+      "overdue_ratio": 0.9036026343698417,
+      "overdue_91plus_usd": 50429.66,
+      "collection_ratio": 0.6730303088910707,
+      "aging": [
+        {
+          "bucket": "Non échu",
+          "balance_usd": 6926.17,
+          "invoices": 5
+        },
+        {
+          "bucket": "1–30 j",
+          "balance_usd": 3337.5,
+          "invoices": 1
+        },
+        {
+          "bucket": "31–60 j",
+          "balance_usd": 6375.62,
+          "invoices": 2
+        },
+        {
+          "bucket": "61–90 j",
+          "balance_usd": 4781.25,
+          "invoices": 1
+        },
+        {
+          "bucket": "91+ j",
+          "balance_usd": 50429.66,
+          "invoices": 19
+        }
+      ],
+      "top5": [
+        {
+          "client": "CL-010",
+          "overdue_usd": 15870.62,
+          "balance_usd": 18020.62,
+          "max_days_overdue": 322
+        },
+        {
+          "client": "CL-022",
+          "overdue_usd": 13025.25,
+          "balance_usd": 16338.43,
+          "max_days_overdue": 220
+        },
+        {
+          "client": "CL-011",
+          "overdue_usd": 12719.93,
+          "balance_usd": 12719.93,
+          "max_days_overdue": 334
+        },
+        {
+          "client": "CL-012",
+          "overdue_usd": 9675.93,
+          "balance_usd": 10726.3,
+          "max_days_overdue": 273
+        },
+        {
+          "client": "CL-023",
+          "overdue_usd": 8144.31,
+          "balance_usd": 8144.31,
+          "max_days_overdue": 309
+        }
+      ],
+      "invoice_vintage": [
+        {
+          "month": "01/2026",
+          "billed_usd": 36679.25,
+          "paid_usd": 28390.25
+        },
+        {
+          "month": "02/2026",
+          "billed_usd": 13201.5,
+          "paid_usd": 4500.5
+        },
+        {
+          "month": "03/2026",
+          "billed_usd": 38028.0,
+          "paid_usd": 15970.76
+        },
+        {
+          "month": "04/2026",
+          "billed_usd": 5475.25,
+          "paid_usd": 5475.25
+        },
+        {
+          "month": "05/2026",
+          "billed_usd": 6100.5,
+          "paid_usd": 6100.5
+        },
+        {
+          "month": "06/2026",
+          "billed_usd": 8901.25,
+          "paid_usd": 5419.51
+        },
+        {
+          "month": "07/2026",
+          "billed_usd": 39577.5,
+          "paid_usd": 38727.5
+        },
+        {
+          "month": "08/2026",
+          "billed_usd": 12551.25,
+          "paid_usd": 5500.57
+        },
+        {
+          "month": "09/2026",
+          "billed_usd": 8176.0,
+          "paid_usd": 1950.75
+        },
+        {
+          "month": "10/2026",
+          "billed_usd": 13350.75,
+          "paid_usd": 5081.63
+        },
+        {
+          "month": "11/2026",
+          "billed_usd": 20776.5,
+          "paid_usd": 17526.26
+        },
+        {
+          "month": "12/2026",
+          "billed_usd": 16928.0,
+          "paid_usd": 13252.07
+        }
+      ]
+    },
+    {
+      "segment": "PME",
+      "zone": "Toutes",
+      "invoices": 80,
+      "clients": 10,
+      "billed_usd": 372758.25,
+      "paid_usd": 242109.99,
+      "balance_usd": 130648.26,
+      "overdue_usd": 109590.46,
+      "overdue_ratio": 0.8388206624412755,
+      "overdue_91plus_usd": 76875.47,
+      "collection_ratio": 0.6495094072364596,
+      "aging": [
+        {
+          "bucket": "Non échu",
+          "balance_usd": 21057.8,
+          "invoices": 8
+        },
+        {
+          "bucket": "1–30 j",
+          "balance_usd": 16719.49,
+          "invoices": 5
+        },
+        {
+          "bucket": "31–60 j",
+          "balance_usd": 15995.5,
+          "invoices": 5
+        },
+        {
+          "bucket": "61–90 j",
+          "balance_usd": 0.0,
+          "invoices": 0
+        },
+        {
+          "bucket": "91+ j",
+          "balance_usd": 76875.47,
+          "invoices": 29
+        }
+      ],
+      "top5": [
+        {
+          "client": "CL-013",
+          "overdue_usd": 21832.68,
+          "balance_usd": 23357.93,
+          "max_days_overdue": 305
+        },
+        {
+          "client": "CL-007",
+          "overdue_usd": 17239.43,
+          "balance_usd": 18489.43,
+          "max_days_overdue": 265
+        },
+        {
+          "client": "CL-010",
+          "overdue_usd": 15870.62,
+          "balance_usd": 18020.62,
+          "max_days_overdue": 322
+        },
+        {
+          "client": "CL-001",
+          "overdue_usd": 14351.43,
+          "balance_usd": 14351.43,
+          "max_days_overdue": 201
+        },
+        {
+          "client": "CL-022",
+          "overdue_usd": 13025.25,
+          "balance_usd": 16338.43,
+          "max_days_overdue": 220
+        }
+      ],
+      "invoice_vintage": [
+        {
+          "month": "01/2026",
+          "billed_usd": 45131.0,
+          "paid_usd": 28678.88
+        },
+        {
+          "month": "02/2026",
+          "billed_usd": 17652.25,
+          "paid_usd": 11751.81
+        },
+        {
+          "month": "03/2026",
+          "billed_usd": 47527.5,
+          "paid_usd": 33239.88
+        },
+        {
+          "month": "04/2026",
+          "billed_usd": 24452.5,
+          "paid_usd": 11344.94
+        },
+        {
+          "month": "05/2026",
+          "billed_usd": 29052.75,
+          "paid_usd": 21389.63
+        },
+        {
+          "month": "06/2026",
+          "billed_usd": 4901.5,
+          "paid_usd": 2513.44
+        },
+        {
+          "month": "07/2026",
+          "billed_usd": 40177.75,
+          "paid_usd": 32514.57
+        },
+        {
+          "month": "08/2026",
+          "billed_usd": 36954.0,
+          "paid_usd": 27540.63
+        },
+        {
+          "month": "09/2026",
+          "billed_usd": 34301.75,
+          "paid_usd": 25764.0
+        },
+        {
+          "month": "10/2026",
+          "billed_usd": 37378.5,
+          "paid_usd": 14701.26
+        },
+        {
+          "month": "11/2026",
+          "billed_usd": 32102.25,
+          "paid_usd": 15132.51
+        },
+        {
+          "month": "12/2026",
+          "billed_usd": 23126.5,
+          "paid_usd": 17538.44
+        }
+      ]
+    },
+    {
+      "segment": "PME",
+      "zone": "Centre",
+      "invoices": 24,
+      "clients": 3,
+      "billed_usd": 108259.75,
+      "paid_usd": 63568.4,
+      "balance_usd": 44691.35,
+      "overdue_usd": 41409.73,
+      "overdue_ratio": 0.926571473003165,
+      "overdue_91plus_usd": 31465.42,
+      "collection_ratio": 0.5871840642528733,
+      "aging": [
+        {
+          "bucket": "Non échu",
+          "balance_usd": 3281.62,
+          "invoices": 2
+        },
+        {
+          "bucket": "1–30 j",
+          "balance_usd": 6525.0,
+          "invoices": 2
+        },
+        {
+          "bucket": "31–60 j",
+          "balance_usd": 3419.31,
+          "invoices": 2
+        },
+        {
+          "bucket": "61–90 j",
+          "balance_usd": 0.0,
+          "invoices": 0
+        },
+        {
+          "bucket": "91+ j",
+          "balance_usd": 31465.42,
+          "invoices": 10
+        }
+      ],
+      "top5": [
+        {
+          "client": "CL-013",
+          "overdue_usd": 21832.68,
+          "balance_usd": 23357.93,
+          "max_days_overdue": 305
+        },
+        {
+          "client": "CL-001",
+          "overdue_usd": 14351.43,
+          "balance_usd": 14351.43,
+          "max_days_overdue": 201
+        },
+        {
+          "client": "CL-025",
+          "overdue_usd": 5225.62,
+          "balance_usd": 6981.99,
+          "max_days_overdue": 333
+        }
+      ],
+      "invoice_vintage": [
+        {
+          "month": "01/2026",
+          "billed_usd": 14652.0,
+          "paid_usd": 9563.88
+        },
+        {
+          "month": "02/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        },
+        {
+          "month": "03/2026",
+          "billed_usd": 16751.25,
+          "paid_usd": 14213.63
+        },
+        {
+          "month": "04/2026",
+          "billed_usd": 12526.0,
+          "paid_usd": 1943.81
+        },
+        {
+          "month": "05/2026",
+          "billed_usd": 6450.75,
+          "paid_usd": 1612.69
+        },
+        {
+          "month": "06/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        },
+        {
+          "month": "07/2026",
+          "billed_usd": 11726.25,
+          "paid_usd": 5275.69
+        },
+        {
+          "month": "08/2026",
+          "billed_usd": 17201.5,
+          "paid_usd": 15232.63
+        },
+        {
+          "month": "09/2026",
+          "billed_usd": 4625.0,
+          "paid_usd": 2312.5
+        },
+        {
+          "month": "10/2026",
+          "billed_usd": 13776.25,
+          "paid_usd": 7644.44
+        },
+        {
+          "month": "11/2026",
+          "billed_usd": 10550.75,
+          "paid_usd": 5769.13
+        },
+        {
+          "month": "12/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        }
+      ]
+    },
+    {
+      "segment": "PME",
+      "zone": "Est",
+      "invoices": 24,
+      "clients": 3,
+      "billed_usd": 111684.75,
+      "paid_usd": 81145.26,
+      "balance_usd": 30539.49,
+      "overdue_usd": 19476.49,
+      "overdue_ratio": 0.6377477161537406,
+      "overdue_91plus_usd": 18595.24,
+      "collection_ratio": 0.7265563114033026,
+      "aging": [
+        {
+          "bucket": "Non échu",
+          "balance_usd": 11063.0,
+          "invoices": 2
+        },
+        {
+          "bucket": "1–30 j",
+          "balance_usd": 881.25,
+          "invoices": 1
+        },
+        {
+          "bucket": "31–60 j",
+          "balance_usd": 0.0,
+          "invoices": 0
+        },
+        {
+          "bucket": "61–90 j",
+          "balance_usd": 0.0,
+          "invoices": 0
+        },
+        {
+          "bucket": "91+ j",
+          "balance_usd": 18595.24,
+          "invoices": 9
+        }
+      ],
+      "top5": [
+        {
+          "client": "CL-004",
+          "overdue_usd": 9031.87,
+          "balance_usd": 9031.87,
+          "max_days_overdue": 276
+        },
+        {
+          "client": "CL-028",
+          "overdue_usd": 6675.38,
+          "balance_usd": 17738.38,
+          "max_days_overdue": 289
+        },
+        {
+          "client": "CL-016",
+          "overdue_usd": 3769.24,
+          "balance_usd": 3769.24,
+          "max_days_overdue": 213
+        }
+      ],
+      "invoice_vintage": [
+        {
+          "month": "01/2026",
+          "billed_usd": 11701.75,
+          "paid_usd": 5344.75
+        },
+        {
+          "month": "02/2026",
+          "billed_usd": 7326.5,
+          "paid_usd": 7326.5
+        },
+        {
+          "month": "03/2026",
+          "billed_usd": 13825.5,
+          "paid_usd": 8875.5
+        },
+        {
+          "month": "04/2026",
+          "billed_usd": 11476.25,
+          "paid_usd": 8950.88
+        },
+        {
+          "month": "05/2026",
+          "billed_usd": 15076.5,
+          "paid_usd": 12251.44
+        },
+        {
+          "month": "06/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        },
+        {
+          "month": "07/2026",
+          "billed_usd": 4800.75,
+          "paid_usd": 4438.13
+        },
+        {
+          "month": "08/2026",
+          "billed_usd": 9176.0,
+          "paid_usd": 7600.81
+        },
+        {
+          "month": "09/2026",
+          "billed_usd": 15451.0,
+          "paid_usd": 15451.0
+        },
+        {
+          "month": "10/2026",
+          "billed_usd": 1175.0,
+          "paid_usd": 293.75
+        },
+        {
+          "month": "11/2026",
+          "billed_usd": 8100.5,
+          "paid_usd": 0.0
+        },
+        {
+          "month": "12/2026",
+          "billed_usd": 13575.0,
+          "paid_usd": 10612.5
+        }
+      ]
+    },
+    {
+      "segment": "PME",
+      "zone": "Ouest",
+      "invoices": 16,
+      "clients": 2,
+      "billed_usd": 71881.75,
+      "paid_usd": 50823.38,
+      "balance_usd": 21058.37,
+      "overdue_usd": 19808.37,
+      "overdue_ratio": 0.9406411797304349,
+      "overdue_91plus_usd": 4144.19,
+      "collection_ratio": 0.7070414952334911,
+      "aging": [
+        {
+          "bucket": "Non échu",
+          "balance_usd": 1250.0,
+          "invoices": 1
+        },
+        {
+          "bucket": "1–30 j",
+          "balance_usd": 9313.24,
+          "invoices": 2
+        },
+        {
+          "bucket": "31–60 j",
+          "balance_usd": 6350.94,
+          "invoices": 2
+        },
+        {
+          "bucket": "61–90 j",
+          "balance_usd": 0.0,
+          "invoices": 0
+        },
+        {
+          "bucket": "91+ j",
+          "balance_usd": 4144.19,
+          "invoices": 3
+        }
+      ],
+      "top5": [
+        {
+          "client": "CL-007",
+          "overdue_usd": 17239.43,
+          "balance_usd": 18489.43,
+          "max_days_overdue": 265
+        },
+        {
+          "client": "CL-019",
+          "overdue_usd": 2568.94,
+          "balance_usd": 2568.94,
+          "max_days_overdue": 319
+        }
+      ],
+      "invoice_vintage": [
+        {
+          "month": "01/2026",
+          "billed_usd": 6725.75,
+          "paid_usd": 6332.0
+        },
+        {
+          "month": "02/2026",
+          "billed_usd": 7375.5,
+          "paid_usd": 3687.75
+        },
+        {
+          "month": "03/2026",
+          "billed_usd": 2775.0,
+          "paid_usd": 2775.0
+        },
+        {
+          "month": "04/2026",
+          "billed_usd": 450.25,
+          "paid_usd": 450.25
+        },
+        {
+          "month": "05/2026",
+          "billed_usd": 7525.5,
+          "paid_usd": 7525.5
+        },
+        {
+          "month": "06/2026",
+          "billed_usd": 250.75,
+          "paid_usd": 188.06
+        },
+        {
+          "month": "07/2026",
+          "billed_usd": 11675.75,
+          "paid_usd": 11675.75
+        },
+        {
+          "month": "08/2026",
+          "billed_usd": 2750.75,
+          "paid_usd": 2750.75
+        },
+        {
+          "month": "09/2026",
+          "billed_usd": 7425.25,
+          "paid_usd": 7425.25
+        },
+        {
+          "month": "10/2026",
+          "billed_usd": 22427.25,
+          "paid_usd": 6763.07
+        },
+        {
+          "month": "11/2026",
+          "billed_usd": 2500.0,
+          "paid_usd": 1250.0
+        },
+        {
+          "month": "12/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        }
+      ]
+    },
+    {
+      "segment": "PME",
+      "zone": "Sud",
+      "invoices": 16,
+      "clients": 2,
+      "billed_usd": 80932.0,
+      "paid_usd": 46572.95,
+      "balance_usd": 34359.05,
+      "overdue_usd": 28895.87,
+      "overdue_ratio": 0.8409973500431472,
+      "overdue_91plus_usd": 22670.62,
+      "collection_ratio": 0.5754577917263876,
+      "aging": [
+        {
+          "bucket": "Non échu",
+          "balance_usd": 5463.18,
+          "invoices": 3
+        },
+        {
+          "bucket": "1–30 j",
+          "balance_usd": 0.0,
+          "invoices": 0
+        },
+        {
+          "bucket": "31–60 j",
+          "balance_usd": 6225.25,
+          "invoices": 1
+        },
+        {
+          "bucket": "61–90 j",
+          "balance_usd": 0.0,
+          "invoices": 0
+        },
+        {
+          "bucket": "91+ j",
+          "balance_usd": 22670.62,
+          "invoices": 7
+        }
+      ],
+      "top5": [
+        {
+          "client": "CL-010",
+          "overdue_usd": 15870.62,
+          "balance_usd": 18020.62,
+          "max_days_overdue": 322
+        },
+        {
+          "client": "CL-022",
+          "overdue_usd": 13025.25,
+          "balance_usd": 16338.43,
+          "max_days_overdue": 220
+        }
+      ],
+      "invoice_vintage": [
+        {
+          "month": "01/2026",
+          "billed_usd": 12051.5,
+          "paid_usd": 7438.25
+        },
+        {
+          "month": "02/2026",
+          "billed_usd": 2950.25,
+          "paid_usd": 737.56
+        },
+        {
+          "month": "03/2026",
+          "billed_usd": 14175.75,
+          "paid_usd": 7375.75
+        },
+        {
+          "month": "04/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        },
+        {
+          "month": "05/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        },
+        {
+          "month": "06/2026",
+          "billed_usd": 4650.75,
+          "paid_usd": 2325.38
+        },
+        {
+          "month": "07/2026",
+          "billed_usd": 11975.0,
+          "paid_usd": 11125.0
+        },
+        {
+          "month": "08/2026",
+          "billed_usd": 7825.75,
+          "paid_usd": 1956.44
+        },
+        {
+          "month": "09/2026",
+          "billed_usd": 6800.5,
+          "paid_usd": 575.25
+        },
+        {
+          "month": "10/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        },
+        {
+          "month": "11/2026",
+          "billed_usd": 10951.0,
+          "paid_usd": 8113.38
+        },
+        {
+          "month": "12/2026",
+          "billed_usd": 9551.5,
+          "paid_usd": 6925.94
+        }
+      ]
+    },
+    {
+      "segment": "Grandes entreprises",
+      "zone": "Toutes",
+      "invoices": 80,
+      "clients": 10,
+      "billed_usd": 382807.5,
+      "paid_usd": 259404.75,
+      "balance_usd": 123402.75,
+      "overdue_usd": 112395.57,
+      "overdue_ratio": 0.9108027981548223,
+      "overdue_91plus_usd": 70442.84,
+      "collection_ratio": 0.6776375854705041,
+      "aging": [
+        {
+          "bucket": "Non échu",
+          "balance_usd": 11007.18,
+          "invoices": 2
+        },
+        {
+          "bucket": "1–30 j",
+          "balance_usd": 19602.05,
+          "invoices": 7
+        },
+        {
+          "bucket": "31–60 j",
+          "balance_usd": 10813.06,
+          "invoices": 4
+        },
+        {
+          "bucket": "61–90 j",
+          "balance_usd": 11537.62,
+          "invoices": 3
+        },
+        {
+          "bucket": "91+ j",
+          "balance_usd": 70442.84,
+          "invoices": 31
+        }
+      ],
+      "top5": [
+        {
+          "client": "CL-002",
+          "overdue_usd": 21031.87,
+          "balance_usd": 21031.87,
+          "max_days_overdue": 200
+        },
+        {
+          "client": "CL-029",
+          "overdue_usd": 18551.55,
+          "balance_usd": 18551.55,
+          "max_days_overdue": 290
+        },
+        {
+          "client": "CL-011",
+          "overdue_usd": 12719.93,
+          "balance_usd": 12719.93,
+          "max_days_overdue": 334
+        },
+        {
+          "client": "CL-026",
+          "overdue_usd": 12319.49,
+          "balance_usd": 12319.49,
+          "max_days_overdue": 311
+        },
+        {
+          "client": "CL-005",
+          "overdue_usd": 10751.12,
+          "balance_usd": 16845.24,
+          "max_days_overdue": 321
+        }
+      ],
+      "invoice_vintage": [
+        {
+          "month": "01/2026",
+          "billed_usd": 34078.75,
+          "paid_usd": 24252.44
+        },
+        {
+          "month": "02/2026",
+          "billed_usd": 18352.25,
+          "paid_usd": 12414.13
+        },
+        {
+          "month": "03/2026",
+          "billed_usd": 29277.0,
+          "paid_usd": 16694.89
+        },
+        {
+          "month": "04/2026",
+          "billed_usd": 33103.0,
+          "paid_usd": 29902.69
+        },
+        {
+          "month": "05/2026",
+          "billed_usd": 27127.0,
+          "paid_usd": 21957.69
+        },
+        {
+          "month": "06/2026",
+          "billed_usd": 39076.25,
+          "paid_usd": 21738.13
+        },
+        {
+          "month": "07/2026",
+          "billed_usd": 44505.75,
+          "paid_usd": 40192.69
+        },
+        {
+          "month": "08/2026",
+          "billed_usd": 44602.75,
+          "paid_usd": 32527.25
+        },
+        {
+          "month": "09/2026",
+          "billed_usd": 22726.25,
+          "paid_usd": 12175.88
+        },
+        {
+          "month": "10/2026",
+          "billed_usd": 37878.0,
+          "paid_usd": 17676.76
+        },
+        {
+          "month": "11/2026",
+          "billed_usd": 37653.75,
+          "paid_usd": 21539.57
+        },
+        {
+          "month": "12/2026",
+          "billed_usd": 14426.75,
+          "paid_usd": 8332.63
+        }
+      ]
+    },
+    {
+      "segment": "Grandes entreprises",
+      "zone": "Centre",
+      "invoices": 24,
+      "clients": 3,
+      "billed_usd": 126683.0,
+      "paid_usd": 83955.59,
+      "balance_usd": 42727.41,
+      "overdue_usd": 37814.35,
+      "overdue_ratio": 0.8850138587852622,
+      "overdue_91plus_usd": 21400.8,
+      "collection_ratio": 0.6627218332372931,
+      "aging": [
+        {
+          "bucket": "Non échu",
+          "balance_usd": 4913.06,
+          "invoices": 1
+        },
+        {
+          "bucket": "1–30 j",
+          "balance_usd": 3975.74,
+          "invoices": 2
+        },
+        {
+          "bucket": "31–60 j",
+          "balance_usd": 7019.06,
+          "invoices": 2
+        },
+        {
+          "bucket": "61–90 j",
+          "balance_usd": 5418.75,
+          "invoices": 1
+        },
+        {
+          "bucket": "91+ j",
+          "balance_usd": 21400.8,
+          "invoices": 8
+        }
+      ],
+      "top5": [
+        {
+          "client": "CL-002",
+          "overdue_usd": 21031.87,
+          "balance_usd": 21031.87,
+          "max_days_overdue": 200
+        },
+        {
+          "client": "CL-026",
+          "overdue_usd": 12319.49,
+          "balance_usd": 12319.49,
+          "max_days_overdue": 311
+        },
+        {
+          "client": "CL-014",
+          "overdue_usd": 4462.99,
+          "balance_usd": 9376.05,
+          "max_days_overdue": 288
+        }
+      ],
+      "invoice_vintage": [
+        {
+          "month": "01/2026",
+          "billed_usd": 5225.0,
+          "paid_usd": 3918.75
+        },
+        {
+          "month": "02/2026",
+          "billed_usd": 13726.25,
+          "paid_usd": 10601.25
+        },
+        {
+          "month": "03/2026",
+          "billed_usd": 2600.0,
+          "paid_usd": 2600.0
+        },
+        {
+          "month": "04/2026",
+          "billed_usd": 21801.5,
+          "paid_usd": 18601.19
+        },
+        {
+          "month": "05/2026",
+          "billed_usd": 6275.0,
+          "paid_usd": 6275.0
+        },
+        {
+          "month": "06/2026",
+          "billed_usd": 27600.75,
+          "paid_usd": 14362.88
+        },
+        {
+          "month": "07/2026",
+          "billed_usd": 2125.5,
+          "paid_usd": 1594.13
+        },
+        {
+          "month": "08/2026",
+          "billed_usd": 14551.25,
+          "paid_usd": 14551.25
+        },
+        {
+          "month": "09/2026",
+          "billed_usd": 7225.0,
+          "paid_usd": 1806.25
+        },
+        {
+          "month": "10/2026",
+          "billed_usd": 19002.0,
+          "paid_usd": 8007.2
+        },
+        {
+          "month": "11/2026",
+          "billed_usd": 6550.75,
+          "paid_usd": 1637.69
+        },
+        {
+          "month": "12/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        }
+      ]
+    },
+    {
+      "segment": "Grandes entreprises",
+      "zone": "Est",
+      "invoices": 24,
+      "clients": 3,
+      "billed_usd": 100886.0,
+      "paid_usd": 55051.52,
+      "balance_usd": 45834.48,
+      "overdue_usd": 39740.36,
+      "overdue_ratio": 0.867040708217918,
+      "overdue_91plus_usd": 25439.49,
+      "collection_ratio": 0.5456804710267034,
+      "aging": [
+        {
+          "bucket": "Non échu",
+          "balance_usd": 6094.12,
+          "invoices": 1
+        },
+        {
+          "bucket": "1–30 j",
+          "balance_usd": 12169.5,
+          "invoices": 3
+        },
+        {
+          "bucket": "31–60 j",
+          "balance_usd": 793.75,
+          "invoices": 1
+        },
+        {
+          "bucket": "61–90 j",
+          "balance_usd": 1337.62,
+          "invoices": 1
+        },
+        {
+          "bucket": "91+ j",
+          "balance_usd": 25439.49,
+          "invoices": 10
+        }
+      ],
+      "top5": [
+        {
+          "client": "CL-029",
+          "overdue_usd": 18551.55,
+          "balance_usd": 18551.55,
+          "max_days_overdue": 290
+        },
+        {
+          "client": "CL-005",
+          "overdue_usd": 10751.12,
+          "balance_usd": 16845.24,
+          "max_days_overdue": 321
+        },
+        {
+          "client": "CL-017",
+          "overdue_usd": 10437.69,
+          "balance_usd": 10437.69,
+          "max_days_overdue": 150
+        }
+      ],
+      "invoice_vintage": [
+        {
+          "month": "01/2026",
+          "billed_usd": 9351.0,
+          "paid_usd": 5344.44
+        },
+        {
+          "month": "02/2026",
+          "billed_usd": 2000.5,
+          "paid_usd": 500.13
+        },
+        {
+          "month": "03/2026",
+          "billed_usd": 8550.5,
+          "paid_usd": 6412.88
+        },
+        {
+          "month": "04/2026",
+          "billed_usd": 4525.75,
+          "paid_usd": 4525.75
+        },
+        {
+          "month": "05/2026",
+          "billed_usd": 11952.0,
+          "paid_usd": 8463.94
+        },
+        {
+          "month": "06/2026",
+          "billed_usd": 11475.5,
+          "paid_usd": 7375.25
+        },
+        {
+          "month": "07/2026",
+          "billed_usd": 2226.0,
+          "paid_usd": 819.56
+        },
+        {
+          "month": "08/2026",
+          "billed_usd": 9400.25,
+          "paid_usd": 600.06
+        },
+        {
+          "month": "09/2026",
+          "billed_usd": 12501.0,
+          "paid_usd": 10369.63
+        },
+        {
+          "month": "10/2026",
+          "billed_usd": 7151.0,
+          "paid_usd": 2725.81
+        },
+        {
+          "month": "11/2026",
+          "billed_usd": 12601.5,
+          "paid_usd": 4857.19
+        },
+        {
+          "month": "12/2026",
+          "billed_usd": 9151.0,
+          "paid_usd": 3056.88
+        }
+      ]
+    },
+    {
+      "segment": "Grandes entreprises",
+      "zone": "Ouest",
+      "invoices": 16,
+      "clients": 2,
+      "billed_usd": 71056.5,
+      "paid_usd": 57079.88,
+      "balance_usd": 13976.62,
+      "overdue_usd": 13976.62,
+      "overdue_ratio": 1.0,
+      "overdue_91plus_usd": 7519.56,
+      "collection_ratio": 0.8033027238887365,
+      "aging": [
+        {
+          "bucket": "Non échu",
+          "balance_usd": 0.0,
+          "invoices": 0
+        },
+        {
+          "bucket": "1–30 j",
+          "balance_usd": 3456.81,
+          "invoices": 2
+        },
+        {
+          "bucket": "31–60 j",
+          "balance_usd": 3000.25,
+          "invoices": 1
+        },
+        {
+          "bucket": "61–90 j",
+          "balance_usd": 0.0,
+          "invoices": 0
+        },
+        {
+          "bucket": "91+ j",
+          "balance_usd": 7519.56,
+          "invoices": 6
+        }
+      ],
+      "top5": [
+        {
+          "client": "CL-008",
+          "overdue_usd": 7513.31,
+          "balance_usd": 7513.31,
+          "max_days_overdue": 204
+        },
+        {
+          "client": "CL-020",
+          "overdue_usd": 6463.31,
+          "balance_usd": 6463.31,
+          "max_days_overdue": 331
+        }
+      ],
+      "invoice_vintage": [
+        {
+          "month": "01/2026",
+          "billed_usd": 2800.5,
+          "paid_usd": 1962.75
+        },
+        {
+          "month": "02/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        },
+        {
+          "month": "03/2026",
+          "billed_usd": 2125.5,
+          "paid_usd": 1594.13
+        },
+        {
+          "month": "04/2026",
+          "billed_usd": 6775.75,
+          "paid_usd": 6775.75
+        },
+        {
+          "month": "05/2026",
+          "billed_usd": 6725.0,
+          "paid_usd": 5043.75
+        },
+        {
+          "month": "06/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        },
+        {
+          "month": "07/2026",
+          "billed_usd": 18852.5,
+          "paid_usd": 16477.25
+        },
+        {
+          "month": "08/2026",
+          "billed_usd": 15925.75,
+          "paid_usd": 13831.81
+        },
+        {
+          "month": "09/2026",
+          "billed_usd": 3000.25,
+          "paid_usd": 0.0
+        },
+        {
+          "month": "10/2026",
+          "billed_usd": 5350.0,
+          "paid_usd": 5350.0
+        },
+        {
+          "month": "11/2026",
+          "billed_usd": 9501.25,
+          "paid_usd": 6044.44
+        },
+        {
+          "month": "12/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        }
+      ]
+    },
+    {
+      "segment": "Grandes entreprises",
+      "zone": "Sud",
+      "invoices": 16,
+      "clients": 2,
+      "billed_usd": 84182.0,
+      "paid_usd": 63317.76,
+      "balance_usd": 20864.24,
+      "overdue_usd": 20864.24,
+      "overdue_ratio": 1.0,
+      "overdue_91plus_usd": 16082.99,
+      "collection_ratio": 0.752153191893754,
+      "aging": [
+        {
+          "bucket": "Non échu",
+          "balance_usd": 0.0,
+          "invoices": 0
+        },
+        {
+          "bucket": "1–30 j",
+          "balance_usd": 0.0,
+          "invoices": 0
+        },
+        {
+          "bucket": "31–60 j",
+          "balance_usd": 0.0,
+          "invoices": 0
+        },
+        {
+          "bucket": "61–90 j",
+          "balance_usd": 4781.25,
+          "invoices": 1
+        },
+        {
+          "bucket": "91+ j",
+          "balance_usd": 16082.99,
+          "invoices": 7
+        }
+      ],
+      "top5": [
+        {
+          "client": "CL-011",
+          "overdue_usd": 12719.93,
+          "balance_usd": 12719.93,
+          "max_days_overdue": 334
+        },
+        {
+          "client": "CL-023",
+          "overdue_usd": 8144.31,
+          "balance_usd": 8144.31,
+          "max_days_overdue": 309
+        }
+      ],
+      "invoice_vintage": [
+        {
+          "month": "01/2026",
+          "billed_usd": 16702.25,
+          "paid_usd": 13026.5
+        },
+        {
+          "month": "02/2026",
+          "billed_usd": 2625.5,
+          "paid_usd": 1312.75
+        },
+        {
+          "month": "03/2026",
+          "billed_usd": 16001.0,
+          "paid_usd": 6087.88
+        },
+        {
+          "month": "04/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        },
+        {
+          "month": "05/2026",
+          "billed_usd": 2175.0,
+          "paid_usd": 2175.0
+        },
+        {
+          "month": "06/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        },
+        {
+          "month": "07/2026",
+          "billed_usd": 21301.75,
+          "paid_usd": 21301.75
+        },
+        {
+          "month": "08/2026",
+          "billed_usd": 4725.5,
+          "paid_usd": 3544.13
+        },
+        {
+          "month": "09/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        },
+        {
+          "month": "10/2026",
+          "billed_usd": 6375.0,
+          "paid_usd": 1593.75
+        },
+        {
+          "month": "11/2026",
+          "billed_usd": 9000.25,
+          "paid_usd": 9000.25
+        },
+        {
+          "month": "12/2026",
+          "billed_usd": 5275.75,
+          "paid_usd": 5275.75
+        }
+      ]
+    },
+    {
+      "segment": "Institutions",
+      "zone": "Toutes",
+      "invoices": 80,
+      "clients": 10,
+      "billed_usd": 363581.5,
+      "paid_usd": 230620.68,
+      "balance_usd": 132960.82,
+      "overdue_usd": 102589.7,
+      "overdue_ratio": 0.7715784243809567,
+      "overdue_91plus_usd": 68705.77,
+      "collection_ratio": 0.6343025704003091,
+      "aging": [
+        {
+          "bucket": "Non échu",
+          "balance_usd": 30371.12,
+          "invoices": 7
+        },
+        {
+          "bucket": "1–30 j",
+          "balance_usd": 21451.06,
+          "invoices": 8
+        },
+        {
+          "bucket": "31–60 j",
+          "balance_usd": 1506.81,
+          "invoices": 2
+        },
+        {
+          "bucket": "61–90 j",
+          "balance_usd": 10926.06,
+          "invoices": 3
+        },
+        {
+          "bucket": "91+ j",
+          "balance_usd": 68705.77,
+          "invoices": 24
+        }
+      ],
+      "top5": [
+        {
+          "client": "CL-027",
+          "overdue_usd": 18769.81,
+          "balance_usd": 18769.81,
+          "max_days_overdue": 256
+        },
+        {
+          "client": "CL-003",
+          "overdue_usd": 17563.69,
+          "balance_usd": 24645.32,
+          "max_days_overdue": 174
+        },
+        {
+          "client": "CL-030",
+          "overdue_usd": 13357.18,
+          "balance_usd": 13357.18,
+          "max_days_overdue": 238
+        },
+        {
+          "client": "CL-009",
+          "overdue_usd": 11819.06,
+          "balance_usd": 19594.31,
+          "max_days_overdue": 257
+        },
+        {
+          "client": "CL-006",
+          "overdue_usd": 10576.86,
+          "balance_usd": 10576.86,
+          "max_days_overdue": 298
+        }
+      ],
+      "invoice_vintage": [
+        {
+          "month": "01/2026",
+          "billed_usd": 36428.25,
+          "paid_usd": 33252.82
+        },
+        {
+          "month": "02/2026",
+          "billed_usd": 33878.5,
+          "paid_usd": 19396.32
+        },
+        {
+          "month": "03/2026",
+          "billed_usd": 49554.0,
+          "paid_usd": 38253.08
+        },
+        {
+          "month": "04/2026",
+          "billed_usd": 39776.25,
+          "paid_usd": 31376.0
+        },
+        {
+          "month": "05/2026",
+          "billed_usd": 18027.5,
+          "paid_usd": 17177.25
+        },
+        {
+          "month": "06/2026",
+          "billed_usd": 41878.75,
+          "paid_usd": 22508.51
+        },
+        {
+          "month": "07/2026",
+          "billed_usd": 18902.25,
+          "paid_usd": 7775.75
+        },
+        {
+          "month": "08/2026",
+          "billed_usd": 18076.25,
+          "paid_usd": 7575.31
+        },
+        {
+          "month": "09/2026",
+          "billed_usd": 29203.25,
+          "paid_usd": 27421.69
+        },
+        {
+          "month": "10/2026",
+          "billed_usd": 23352.5,
+          "paid_usd": 15907.63
+        },
+        {
+          "month": "11/2026",
+          "billed_usd": 34526.5,
+          "paid_usd": 5631.57
+        },
+        {
+          "month": "12/2026",
+          "billed_usd": 19977.5,
+          "paid_usd": 4344.75
+        }
+      ]
+    },
+    {
+      "segment": "Institutions",
+      "zone": "Centre",
+      "invoices": 24,
+      "clients": 3,
+      "billed_usd": 121684.25,
+      "paid_usd": 62304.62,
+      "balance_usd": 59379.63,
+      "overdue_usd": 38246.75,
+      "overdue_ratio": 0.6441055627999029,
+      "overdue_91plus_usd": 12901.06,
+      "collection_ratio": 0.512018769890105,
+      "aging": [
+        {
+          "bucket": "Non échu",
+          "balance_usd": 21132.88,
+          "invoices": 4
+        },
+        {
+          "bucket": "1–30 j",
+          "balance_usd": 14844.75,
+          "invoices": 4
+        },
+        {
+          "bucket": "31–60 j",
+          "balance_usd": 0.0,
+          "invoices": 0
+        },
+        {
+          "bucket": "61–90 j",
+          "balance_usd": 10500.94,
+          "invoices": 2
+        },
+        {
+          "bucket": "91+ j",
+          "balance_usd": 12901.06,
+          "invoices": 5
+        }
+      ],
+      "top5": [
+        {
+          "client": "CL-027",
+          "overdue_usd": 18769.81,
+          "balance_usd": 18769.81,
+          "max_days_overdue": 256
+        },
+        {
+          "client": "CL-003",
+          "overdue_usd": 17563.69,
+          "balance_usd": 24645.32,
+          "max_days_overdue": 174
+        },
+        {
+          "client": "CL-015",
+          "overdue_usd": 1913.25,
+          "balance_usd": 15964.5,
+          "max_days_overdue": 85
+        }
+      ],
+      "invoice_vintage": [
+        {
+          "month": "01/2026",
+          "billed_usd": 5250.25,
+          "paid_usd": 5250.25
+        },
+        {
+          "month": "02/2026",
+          "billed_usd": 600.5,
+          "paid_usd": 450.38
+        },
+        {
+          "month": "03/2026",
+          "billed_usd": 13050.5,
+          "paid_usd": 13050.5
+        },
+        {
+          "month": "04/2026",
+          "billed_usd": 17550.75,
+          "paid_usd": 13638.0
+        },
+        {
+          "month": "05/2026",
+          "billed_usd": 6951.5,
+          "paid_usd": 6888.81
+        },
+        {
+          "month": "06/2026",
+          "billed_usd": 17425.5,
+          "paid_usd": 8650.0
+        },
+        {
+          "month": "07/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        },
+        {
+          "month": "08/2026",
+          "billed_usd": 13626.25,
+          "paid_usd": 3125.31
+        },
+        {
+          "month": "09/2026",
+          "billed_usd": 3175.5,
+          "paid_usd": 3175.5
+        },
+        {
+          "month": "10/2026",
+          "billed_usd": 3126.0,
+          "paid_usd": 781.5
+        },
+        {
+          "month": "11/2026",
+          "billed_usd": 23050.75,
+          "paid_usd": 4000.0
+        },
+        {
+          "month": "12/2026",
+          "billed_usd": 17876.75,
+          "paid_usd": 3294.37
+        }
+      ]
+    },
+    {
+      "segment": "Institutions",
+      "zone": "Est",
+      "invoices": 24,
+      "clients": 3,
+      "billed_usd": 110911.0,
+      "paid_usd": 77570.09,
+      "balance_usd": 33340.91,
+      "overdue_usd": 33340.91,
+      "overdue_ratio": 1.0,
+      "overdue_91plus_usd": 32915.79,
+      "collection_ratio": 0.6993904121322502,
+      "aging": [
+        {
+          "bucket": "Non échu",
+          "balance_usd": 0.0,
+          "invoices": 0
+        },
+        {
+          "bucket": "1–30 j",
+          "balance_usd": 0.0,
+          "invoices": 0
+        },
+        {
+          "bucket": "31–60 j",
+          "balance_usd": 0.0,
+          "invoices": 0
+        },
+        {
+          "bucket": "61–90 j",
+          "balance_usd": 425.12,
+          "invoices": 1
+        },
+        {
+          "bucket": "91+ j",
+          "balance_usd": 32915.79,
+          "invoices": 11
+        }
+      ],
+      "top5": [
+        {
+          "client": "CL-030",
+          "overdue_usd": 13357.18,
+          "balance_usd": 13357.18,
+          "max_days_overdue": 238
+        },
+        {
+          "client": "CL-006",
+          "overdue_usd": 10576.86,
+          "balance_usd": 10576.86,
+          "max_days_overdue": 298
+        },
+        {
+          "client": "CL-018",
+          "overdue_usd": 9406.87,
+          "balance_usd": 9406.87,
+          "max_days_overdue": 272
+        }
+      ],
+      "invoice_vintage": [
+        {
+          "month": "01/2026",
+          "billed_usd": 7901.5,
+          "paid_usd": 6601.13
+        },
+        {
+          "month": "02/2026",
+          "billed_usd": 12476.25,
+          "paid_usd": 11870.0
+        },
+        {
+          "month": "03/2026",
+          "billed_usd": 17727.0,
+          "paid_usd": 11770.2
+        },
+        {
+          "month": "04/2026",
+          "billed_usd": 16750.25,
+          "paid_usd": 12262.75
+        },
+        {
+          "month": "05/2026",
+          "billed_usd": 4000.25,
+          "paid_usd": 4000.25
+        },
+        {
+          "month": "06/2026",
+          "billed_usd": 15852.0,
+          "paid_usd": 6413.63
+        },
+        {
+          "month": "07/2026",
+          "billed_usd": 12601.5,
+          "paid_usd": 1475.0
+        },
+        {
+          "month": "08/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        },
+        {
+          "month": "09/2026",
+          "billed_usd": 13576.5,
+          "paid_usd": 13151.38
+        },
+        {
+          "month": "10/2026",
+          "billed_usd": 10025.75,
+          "paid_usd": 10025.75
+        },
+        {
+          "month": "11/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        },
+        {
+          "month": "12/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        }
+      ]
+    },
+    {
+      "segment": "Institutions",
+      "zone": "Ouest",
+      "invoices": 16,
+      "clients": 2,
+      "billed_usd": 76354.5,
+      "paid_usd": 52741.13,
+      "balance_usd": 23613.37,
+      "overdue_usd": 15838.12,
+      "overdue_ratio": 0.6707267958787755,
+      "overdue_91plus_usd": 11212.87,
+      "collection_ratio": 0.6907402969045702,
+      "aging": [
+        {
+          "bucket": "Non échu",
+          "balance_usd": 7775.25,
+          "invoices": 1
+        },
+        {
+          "bucket": "1–30 j",
+          "balance_usd": 3268.81,
+          "invoices": 3
+        },
+        {
+          "bucket": "31–60 j",
+          "balance_usd": 1356.44,
+          "invoices": 1
+        },
+        {
+          "bucket": "61–90 j",
+          "balance_usd": 0.0,
+          "invoices": 0
+        },
+        {
+          "bucket": "91+ j",
+          "balance_usd": 11212.87,
+          "invoices": 3
+        }
+      ],
+      "top5": [
+        {
+          "client": "CL-009",
+          "overdue_usd": 11819.06,
+          "balance_usd": 19594.31,
+          "max_days_overdue": 257
+        },
+        {
+          "client": "CL-021",
+          "overdue_usd": 4019.06,
+          "balance_usd": 4019.06,
+          "max_days_overdue": 317
+        }
+      ],
+      "invoice_vintage": [
+        {
+          "month": "01/2026",
+          "billed_usd": 15351.0,
+          "paid_usd": 13475.94
+        },
+        {
+          "month": "02/2026",
+          "billed_usd": 13176.0,
+          "paid_usd": 4625.75
+        },
+        {
+          "month": "03/2026",
+          "billed_usd": 10925.25,
+          "paid_usd": 10925.25
+        },
+        {
+          "month": "04/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        },
+        {
+          "month": "05/2026",
+          "billed_usd": 3150.25,
+          "paid_usd": 2362.69
+        },
+        {
+          "month": "06/2026",
+          "billed_usd": 4350.75,
+          "paid_usd": 4350.75
+        },
+        {
+          "month": "07/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        },
+        {
+          "month": "08/2026",
+          "billed_usd": 4450.0,
+          "paid_usd": 4450.0
+        },
+        {
+          "month": "09/2026",
+          "billed_usd": 11075.75,
+          "paid_usd": 9719.31
+        },
+        {
+          "month": "10/2026",
+          "billed_usd": 3225.0,
+          "paid_usd": 1612.5
+        },
+        {
+          "month": "11/2026",
+          "billed_usd": 10650.5,
+          "paid_usd": 1218.94
+        },
+        {
+          "month": "12/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        }
+      ]
+    },
+    {
+      "segment": "Institutions",
+      "zone": "Sud",
+      "invoices": 16,
+      "clients": 2,
+      "billed_usd": 54631.75,
+      "paid_usd": 38004.84,
+      "balance_usd": 16626.91,
+      "overdue_usd": 15163.92,
+      "overdue_ratio": 0.9120107103484653,
+      "overdue_91plus_usd": 11676.05,
+      "collection_ratio": 0.6956548161096798,
+      "aging": [
+        {
+          "bucket": "Non échu",
+          "balance_usd": 1462.99,
+          "invoices": 2
+        },
+        {
+          "bucket": "1–30 j",
+          "balance_usd": 3337.5,
+          "invoices": 1
+        },
+        {
+          "bucket": "31–60 j",
+          "balance_usd": 150.37,
+          "invoices": 1
+        },
+        {
+          "bucket": "61–90 j",
+          "balance_usd": 0.0,
+          "invoices": 0
+        },
+        {
+          "bucket": "91+ j",
+          "balance_usd": 11676.05,
+          "invoices": 5
+        }
+      ],
+      "top5": [
+        {
+          "client": "CL-012",
+          "overdue_usd": 9675.93,
+          "balance_usd": 10726.3,
+          "max_days_overdue": 273
+        },
+        {
+          "client": "CL-024",
+          "overdue_usd": 5487.99,
+          "balance_usd": 5900.61,
+          "max_days_overdue": 238
+        }
+      ],
+      "invoice_vintage": [
+        {
+          "month": "01/2026",
+          "billed_usd": 7925.5,
+          "paid_usd": 7925.5
+        },
+        {
+          "month": "02/2026",
+          "billed_usd": 7625.75,
+          "paid_usd": 2450.19
+        },
+        {
+          "month": "03/2026",
+          "billed_usd": 7851.25,
+          "paid_usd": 2507.13
+        },
+        {
+          "month": "04/2026",
+          "billed_usd": 5475.25,
+          "paid_usd": 5475.25
+        },
+        {
+          "month": "05/2026",
+          "billed_usd": 3925.5,
+          "paid_usd": 3925.5
+        },
+        {
+          "month": "06/2026",
+          "billed_usd": 4250.5,
+          "paid_usd": 3094.13
+        },
+        {
+          "month": "07/2026",
+          "billed_usd": 6300.75,
+          "paid_usd": 6300.75
+        },
+        {
+          "month": "08/2026",
+          "billed_usd": 0.0,
+          "paid_usd": 0.0
+        },
+        {
+          "month": "09/2026",
+          "billed_usd": 1375.5,
+          "paid_usd": 1375.5
+        },
+        {
+          "month": "10/2026",
+          "billed_usd": 6975.75,
+          "paid_usd": 3487.88
+        },
+        {
+          "month": "11/2026",
+          "billed_usd": 825.25,
+          "paid_usd": 412.63
+        },
+        {
+          "month": "12/2026",
+          "billed_usd": 2100.75,
+          "paid_usd": 1050.38
+        }
+      ]
+    }
+  ]
+}

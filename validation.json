@@ -1,0 +1,48 @@
+{
+  "status": "pass",
+  "csv_rows": 240,
+  "unique_clients": 30,
+  "segment_zone_combinations": 12,
+  "independent_filter_combinations_checked": 20,
+  "currency": "USD",
+  "cutoff": "2026-12-31",
+  "default_xlsx_formula_caches": "pass",
+  "charts_native": 2,
+  "data_validation_selectors": 2,
+  "source_excel_table": true,
+  "recalculation_tests": [
+    {
+      "file": "Pilotage-Creances-Clients.xlsx",
+      "segment": "Tous",
+      "zone": "Toutes",
+      "invoices": 240,
+      "balance_usd": 387011.83,
+      "overdue_usd": 324575.73,
+      "overdue_ratio": 0.8386713398399217,
+      "status": "pass"
+    },
+    {
+      "file": "PME-Est.xlsx",
+      "segment": "PME",
+      "zone": "Est",
+      "invoices": 24,
+      "balance_usd": 30539.49,
+      "overdue_usd": 19476.49,
+      "overdue_ratio": 0.6377477161537406,
+      "status": "pass"
+    },
+    {
+      "file": "Institutions-Sud.xlsx",
+      "segment": "Institutions",
+      "zone": "Sud",
+      "invoices": 16,
+      "balance_usd": 16626.91,
+      "overdue_usd": 15163.92,
+      "overdue_ratio": 0.9120107103484653,
+      "status": "pass"
+    }
+  ],
+  "equal_due_date_test": "pass",
+  "data_note": "100% synthetic; no source personal data",
+  "rendering_note": "dashboard-preview.png is first page of an actual LibreOffice Calc PDF export, not a mock-up; Microsoft Excel was not available in the test environment."
+}
