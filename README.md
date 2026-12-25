@@ -1,4 +1,8 @@
+![Pilotage du poste clients — Freddy Asiani](docs/banner.svg)
+
 # Pilotage du poste clients | Accounts receivable analytics
+
+[Profil GitHub](https://github.com/Frederic-Asiani) · [Travaux sélectionnés](https://frederic-asiani.github.io/index.html#selection) · [Étude détaillée](https://frederic-asiani.github.io/projets/10-excel-recouvrement/)
 
 **Data Analytics Studio · Freddy Asiani · Excel / Finance**
 
